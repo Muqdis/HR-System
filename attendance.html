@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Mark Attendance</h3>
+<form method="post">
+    <label>Employee</label>
+    <select name="emp_id">
+        {% for emp in employees %}
+        <option value="{{ emp[0] }}">{{ emp[1] }}</option>
+        {% endfor %}
+    </select>
+
+    <label>Status</label>
+    <select name="status">
+        <option>Present</option>
+        <option>Absent</option>
+    </select>
+
+    <button>Submit</button>
+</form>
+{% endblock %}

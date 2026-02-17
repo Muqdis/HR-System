@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Add New Employee</h3>
+<form method="post">
+    <label>Employee Name</label>
+    <input type="text" name="name" required>
+
+    <label>Daily Salary</label>
+    <input type="number" name="salary" required>
+
+    <button>Add Employee</button>
+</form>
+{% endblock %}

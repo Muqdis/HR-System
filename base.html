@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employee Attendance System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <h1>Employee Attendance & Salary System</h1>
+</header>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/add_employee">Add Employee</a>
+    <a href="/attendance">Mark Attendance</a>
+    <a href="/salary">Salary Report</a>
+    {% if session.get('user') %}
+        <a href="/logout" style="float:right;">Logout</a>
+    {% else %}
+        <a href="/login" style="float:right;">Login</a>
+    {% endif %}
+</div>
+
+
+<!-- Main Content -->
+<main class="content">
+    {% block content %}{% endblock %}
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2026 Employee Management System | Flask Project
+</footer>
+
+</body>
+</html>
